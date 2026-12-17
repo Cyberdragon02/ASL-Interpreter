@@ -1,0 +1,29 @@
+Place your readme file here
+
+In order to run this file you must use:
+a Python version between 3.9 and 3.12
+
+one must install openCV and mediapipe, this can be done with
+pip install opencv-python mediapipe==0.10.18
+
+###############################################
+Features List
+###############################################
+
+Interpret Mode: Interprets a fingerspelled message, can work at different speeds
+Learning Games: 3 different game modes ranging in difficulty
+    Learn Signs: shows an image of a sign then asks the user to do it
+    Recall Signs: User can test if they have signs memorized
+    Spelling Game: generates a list of random words the user can spell
+Callibration: measures hand size to work better based on camera distance or hand size
+Data Collection: Built in secret method to read signs and store that data that is used to compare to when interpretting
+
+###############################################
+Grading Shortcuts
+###############################################
+
+Q: quits the app
+I: restarts the app
+D: go into data collection mode (Will mess up the algorith that identifies signs)]
+W: can toggle to the win screen of Spelling Game
+Number Key: change to speed to the pressed number
