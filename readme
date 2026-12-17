@@ -1,5 +1,3 @@
-Place your readme file here
-
 In order to run this file you must use:
 a Python version between 3.9 and 3.12
 
@@ -24,6 +22,6 @@ Grading Shortcuts
 
 Q: quits the app
 I: restarts the app
-D: go into data collection mode (Will mess up the algorith that identifies signs)]
+D: go into data collection mode (Will mess up the algorith that identifies signs)
 W: can toggle to the win screen of Spelling Game
 Number Key: change to speed to the pressed number
